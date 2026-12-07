@@ -19,4 +19,11 @@
     <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="10.0.3" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Remove="EmployeeManagerApp.Tests/**/*.cs" />
+    <Content Remove="EmployeeManagerApp.Tests/**" />
+    <EmbeddedResource Remove="EmployeeManagerApp.Tests/**" />
+    <None Remove="EmployeeManagerApp.Tests/**" />
+  </ItemGroup>
+
 </Project>
